@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff; --text: #17242b; --link: #00638a; --line: #d5e0e5;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #10191e; --text: #e3ebef; --link: #6dd3ff; --line: #2c3b43; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: var(--bg); color: var(--text);
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+}
+a { color: var(--link); }
+main { flex: 1; width: 100%; max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; overflow-wrap: break-word; }
+h1, h2 { line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.3rem; margin-top: 2.25rem; }
+li { margin: .35rem 0; }
+mark { background: #ffe066; color: #17242b; }
+header { border-bottom: 1px solid var(--line); }
+header a {
+  display: flex; align-items: center; gap: .6rem; max-width: 42rem; margin: 0 auto;
+  padding: .75rem 1.25rem; color: inherit; font-weight: 700; text-decoration: none;
+}
+footer {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem;
+  padding: 1.25rem; border-top: 1px solid var(--line);
+}
+
+/* Home: the app icon's sky blue, so the icon's fence sits on the page */
+.home { --link: #0b1418; --line: transparent; --text: #0b1418; background: #14bbff; color-scheme: light; }
+.home main { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.home h1 { font-size: clamp(2.25rem, 9vw, 3.5rem); margin: .5rem 0 0; }
+.home .lead { font-size: 1.3rem; max-width: 26rem; margin: .75rem 0 1rem; }
+.home .play img { display: block; height: auto; }
